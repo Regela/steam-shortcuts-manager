@@ -1,0 +1,9 @@
+[project]
+name = "steam-shortcuts-manager"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.34",
+    "vdf>=3.4",
+]
